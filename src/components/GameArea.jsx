@@ -31,23 +31,25 @@ function GameArea({ updateScore }) {
     function handleCardClick(pokemon) {
         console.log({
             pokemon,
-            alreadyClicked: alreadyClicked
+            alreadyClicked: alreadyClicked,
+            offset
         });
-        console.log(pokemon);
         if (alreadyClicked.includes(pokemon)) {
             updateScore({
                 reset: true,
                 increment: false
             });
             setAlreadyClicked([]);
+            console.log('test');
+            setOffset(0);
         } else {
             updateScore({
                 reset: false,
                 increment: true
             });
             setAlreadyClicked([...alreadyClicked,pokemon]);
+            setOffset(prevOffset => prevOffset + 1)
         }
-        setOffset(offset + 1);
     };
 
     return ( 
