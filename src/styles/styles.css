@@ -1,0 +1,9 @@
+#root {
+    display: grid;
+    gap: 3rem;
+}
+
+body {
+    background-color: rgb(249, 247, 242);
+    min-height: 100svh;
+}
