@@ -6,8 +6,10 @@ function Header({ currentScore, highScore }) {
         <header>
             <h1 className="title">Memory Game</h1>
             <div className="score-board">
-                <span className="current-score">Current score: {currentScore}</span>
-                <span className="high-score">High score: {highScore}</span>
+                <span className="score-text">Current score:</span>
+                <span className="score">{currentScore}</span>
+                <span className="score-text">High score:</span>
+                <span className="score">{highScore}</span>
             </div>
         </header>
      );

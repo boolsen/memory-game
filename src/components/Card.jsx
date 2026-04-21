@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import '../styles/Card.css'
 
 function Card({ pokemonUrl, handleClick }) {
     const [imgUrl, setImgUrl] = useState("")

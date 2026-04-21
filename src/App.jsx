@@ -1,6 +1,8 @@
 import Header from './components/Header.jsx'
 import GameArea from './components/GameArea.jsx'
 import { useState } from "react";
+import './styles/reset.css';
+import './styles/styles.css';
 
 function App() {
   const [currentScore, setCurrentScore] = useState(0);

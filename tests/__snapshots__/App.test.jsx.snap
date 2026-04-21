@@ -1,0 +1,40 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`App component > renders magnificent monkeys 1`] = `
+<div>
+  <header>
+    <h1
+      class="title"
+    >
+      Memory Game
+    </h1>
+    <div
+      class="score-board"
+    >
+      <span
+        class="score-text"
+      >
+        Current score:
+      </span>
+      <span
+        class="score"
+      >
+        0
+      </span>
+      <span
+        class="score-text"
+      >
+        High score:
+      </span>
+      <span
+        class="score"
+      >
+        0
+      </span>
+    </div>
+  </header>
+  <div
+    class="game-area"
+  />
+</div>
+`;
